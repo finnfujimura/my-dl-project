@@ -1,0 +1,7 @@
+num_classes=5
+num_samples=9114
+final_train_loss=0.910398
+final_train_accuracy=0.631514
+final_val_loss=0.870227
+final_val_accuracy=0.642700
+model_file=outputs/model.pt
